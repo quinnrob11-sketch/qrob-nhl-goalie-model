@@ -9714,3 +9714,5 @@ date,market,player,team,opp,book,line,mult,price,side,model_proj,model_p,p_cal,e
 2026-11-28,winner,COL,COL,SJS,model,,,,COL,,0.72,,,65%+,SJS 3-6 COL,HIT,
 2026-11-28,winner,LAK,LAK,ANA,model,,,,LAK,,0.57,,,,ANA 4-5 LAK,HIT,
 2026-11-28,winner,EDM,EDM,SEA,model,,,,EDM,,0.5,,,,EDM 3-2 SEA,HIT,
+2026-11-29,winner,MIN,MIN,CHI,model,,,,MIN,,0.59,,,,MIN 2-3 CHI,MISS,
+2026-11-29,winner,BOS,BOS,VAN,model,,,,BOS,,0.71,,,65%+,VAN 3-4 BOS OT/SO,HIT,
