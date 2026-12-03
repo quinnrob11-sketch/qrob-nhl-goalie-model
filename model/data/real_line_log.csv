@@ -9731,3 +9731,6 @@ date,market,player,team,opp,book,line,mult,price,side,model_proj,model_p,p_cal,e
 2026-12-01,winner,DAL,DAL,SEA,model,,,,DAL,,0.53,,,,DAL 4-2 SEA,HIT,
 2026-12-01,winner,ANA,ANA,MIN,model,,,,ANA,,0.5,,,,MIN 5-4 ANA OT/SO,MISS,
 2026-12-01,winner,LAK,LAK,VGK,model,,,,LAK,,0.52,,,,VGK 3-4 LAK OT/SO,HIT,
+2026-12-02,winner,TBL,TBL,MTL,model,,,,TBL,,0.52,,,,TBL 2-1 MTL,HIT,
+2026-12-02,winner,STL,STL,PIT,model,,,,STL,,0.55,,,,PIT 3-2 STL,MISS,
+2026-12-02,winner,UTA,UTA,WPG,model,,,,UTA,,0.62,,,,WPG 5-6 UTA OT/SO,HIT,
