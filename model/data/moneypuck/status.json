@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T17:13:56+00:00",
+ "at": "2026-12-07T17:29:04+00:00",
  "files": {
   "team_games_ANA": "fresh",
   "team_games_BOS": "fresh",
@@ -17,14 +17,6 @@
   "team_games_MIN": "fresh",
   "team_games_MTL": "fresh",
   "team_games_NSH": "fresh",
-  "team_games_NJD": "fresh",
-  "team_games_NYI": "fresh",
-  "team_games_NYR": "fresh",
-  "team_games_OTT": "fresh",
-  "team_games_PHI": "fresh",
-  "team_games_PIT": "fresh",
-  "team_games_SJS": "fresh",
-  "team_games_SEA": "fresh",
   "team_games_STL": "fresh",
   "team_games_TBL": "fresh",
   "team_games_TOR": "fresh",
@@ -32,7 +24,15 @@
   "team_games_VAN": "fresh",
   "team_games_VGK": "fresh",
   "team_games_WSH": "fresh",
-  "team_games_WPG": "fresh"
+  "team_games_WPG": "fresh",
+  "team_games_NJD": "ok (1168 KB, 30 games)",
+  "team_games_NYI": "ok (3791 KB, 29 games)",
+  "team_games_OTT": "ok (3818 KB, 32 games)",
+  "team_games_NYR": "ok (3800 KB, 29 games)",
+  "team_games_PHI": "ok (3812 KB, 32 games)",
+  "team_games_PIT": "ok (3799 KB, 30 games)",
+  "team_games_SJS": "ok (1177 KB, 33 games)",
+  "team_games_SEA": "ok (1161 KB, 28 games)"
  },
  "teams_at": {
   "BUF": "2026-12-07T12:43:35+00:00",
@@ -51,14 +51,14 @@
   "MIN": "2026-12-07T13:43:40+00:00",
   "MTL": "2026-12-07T13:43:40+00:00",
   "NSH": "2026-12-07T13:43:40+00:00",
-  "NJD": "2026-12-06T21:27:13+00:00",
-  "NYI": "2026-12-06T21:27:13+00:00",
-  "OTT": "2026-12-06T21:27:13+00:00",
-  "NYR": "2026-12-06T21:27:13+00:00",
-  "PHI": "2026-12-06T21:27:13+00:00",
-  "PIT": "2026-12-06T21:27:13+00:00",
-  "SEA": "2026-12-06T21:27:13+00:00",
-  "SJS": "2026-12-06T21:27:13+00:00",
+  "NJD": "2026-12-07T17:29:01+00:00",
+  "NYI": "2026-12-07T17:29:01+00:00",
+  "OTT": "2026-12-07T17:29:01+00:00",
+  "NYR": "2026-12-07T17:29:01+00:00",
+  "PHI": "2026-12-07T17:29:01+00:00",
+  "PIT": "2026-12-07T17:29:01+00:00",
+  "SEA": "2026-12-07T17:29:01+00:00",
+  "SJS": "2026-12-07T17:29:01+00:00",
   "STL": "2026-12-07T08:57:38+00:00",
   "UTA": "2026-12-07T08:57:38+00:00",
   "TBL": "2026-12-07T08:57:38+00:00",
@@ -68,5 +68,5 @@
   "WSH": "2026-12-07T08:57:38+00:00",
   "WPG": "2026-12-07T08:57:38+00:00"
  },
- "recent_rows": 956
+ "recent_rows": 960
 }
