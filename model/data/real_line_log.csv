@@ -9768,3 +9768,7 @@ date,market,player,team,opp,book,line,mult,price,side,model_proj,model_p,p_cal,e
 2026-12-06,winner,EDM,EDM,CHI,model,,,,EDM,,0.56,,,,EDM 4-2 CHI,HIT,
 2026-12-06,winner,ANA,ANA,WPG,model,,,,ANA,,0.59,,,,WPG 3-4 ANA,HIT,
 2026-12-06,winner,BUF,BUF,SEA,model,,,,BUF,,0.51,,,,BUF 3-5 SEA,MISS,
+2026-12-07,winner,COL,COL,NYI,model,,,,COL,,0.57,,,,COL 2-1 NYI OT/SO,HIT,
+2026-12-07,winner,TBL,TBL,CBJ,model,,,,TBL,,0.65,,,,CBJ 3-2 TBL OT/SO,MISS,
+2026-12-07,winner,NJD,NJD,NYR,model,,,,NJD,,0.52,,,,NJD 9-2 NYR,HIT,
+2026-12-07,winner,WSH,WSH,VAN,model,,,,WSH,,0.61,,,,WSH 4-2 VAN,HIT,
