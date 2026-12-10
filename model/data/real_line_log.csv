@@ -9782,3 +9782,6 @@ date,market,player,team,opp,book,line,mult,price,side,model_proj,model_p,p_cal,e
 2026-12-08,winner,NSH,NSH,CGY,model,,,,NSH,,0.51,,,,NSH 5-6 CGY,MISS,
 2026-12-08,winner,MIN,MIN,EDM,model,,,,MIN,,0.6,,,,EDM 5-1 MIN,MISS,
 2026-12-08,winner,SJS,SJS,SEA,model,,,,SJS,,0.57,,,,SEA 4-5 SJS OT/SO,HIT,
+2026-12-09,winner,NJD,NJD,DET,model,,,,NJD,,0.66,,,65%+,DET 1-7 NJD,HIT,
+2026-12-09,winner,DAL,DAL,TOR,model,,,,DAL,,0.66,,,65%+,TOR 0-3 DAL,HIT,
+2026-12-09,winner,LAK,LAK,SJS,model,,,,LAK,,0.66,,,65%+,SJS 3-6 LAK,HIT,
