@@ -1,14 +1,6 @@
 {
- "at": "2026-12-12T15:11:33+00:00",
+ "at": "2026-12-12T15:26:20+00:00",
  "files": {
-  "team_games_ANA": "fresh",
-  "team_games_BOS": "fresh",
-  "team_games_BUF": "fresh",
-  "team_games_CGY": "fresh",
-  "team_games_CAR": "fresh",
-  "team_games_CHI": "fresh",
-  "team_games_COL": "fresh",
-  "team_games_CBJ": "fresh",
   "team_games_DAL": "fresh",
   "team_games_DET": "fresh",
   "team_games_EDM": "fresh",
@@ -32,17 +24,25 @@
   "team_games_VAN": "fresh",
   "team_games_VGK": "fresh",
   "team_games_WSH": "fresh",
-  "team_games_WPG": "fresh"
+  "team_games_WPG": "fresh",
+  "team_games_BOS": "ok (3802 KB, 30 games)",
+  "team_games_ANA": "ok (3813 KB, 33 games)",
+  "team_games_CGY": "ok (3811 KB, 34 games)",
+  "team_games_BUF": "ok (3798 KB, 31 games)",
+  "team_games_CAR": "ok (3799 KB, 31 games)",
+  "team_games_CHI": "ok (3800 KB, 33 games)",
+  "team_games_CBJ": "ok (3793 KB, 29 games)",
+  "team_games_COL": "ok (3804 KB, 31 games)"
  },
  "teams_at": {
-  "BUF": "2026-12-11T19:24:37+00:00",
-  "CGY": "2026-12-11T19:24:37+00:00",
-  "BOS": "2026-12-11T19:24:37+00:00",
-  "ANA": "2026-12-11T19:24:37+00:00",
-  "CHI": "2026-12-11T19:24:37+00:00",
-  "CAR": "2026-12-11T19:24:37+00:00",
-  "CBJ": "2026-12-11T19:24:37+00:00",
-  "COL": "2026-12-11T19:24:37+00:00",
+  "BUF": "2026-12-12T15:26:18+00:00",
+  "CGY": "2026-12-12T15:26:18+00:00",
+  "BOS": "2026-12-12T15:26:18+00:00",
+  "ANA": "2026-12-12T15:26:18+00:00",
+  "CHI": "2026-12-12T15:26:18+00:00",
+  "CAR": "2026-12-12T15:26:18+00:00",
+  "CBJ": "2026-12-12T15:26:18+00:00",
+  "COL": "2026-12-12T15:26:18+00:00",
   "DAL": "2026-12-12T12:41:13+00:00",
   "DET": "2026-12-12T12:41:13+00:00",
   "FLA": "2026-12-12T12:41:13+00:00",
@@ -68,5 +68,5 @@
   "WSH": "2026-12-12T15:05:57+00:00",
   "WPG": "2026-12-12T15:05:57+00:00"
  },
- "recent_rows": 1024
+ "recent_rows": 1026
 }
