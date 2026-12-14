@@ -9813,3 +9813,7 @@ date,market,player,team,opp,book,line,mult,price,side,model_proj,model_p,p_cal,e
 2026-12-12,winner,COL,COL,WSH,model,,,,COL,,0.63,,,,WSH 2-0 COL,MISS,
 2026-12-12,winner,LAK,LAK,VAN,model,,,,LAK,,0.71,,,65%+,VAN 3-2 LAK,MISS,
 2026-12-12,winner,NSH,NSH,SEA,model,,,,NSH,,0.54,,,,NSH 3-2 SEA OT/SO,HIT,
+2026-12-13,winner,CAR,CAR,BOS,model,,,,CAR,,0.76,,,65%+,BOS 1-4 CAR,HIT,
+2026-12-13,winner,NYR,NYR,CBJ,model,,,,NYR,,0.56,,,,CBJ 1-2 NYR,HIT,
+2026-12-13,winner,TOR,TOR,ANA,model,,,,TOR,,0.52,,,,ANA 4-3 TOR,MISS,
+2026-12-13,winner,TBL,TBL,STL,model,,,,TBL,,0.52,,,,TBL 7-2 STL,HIT,
