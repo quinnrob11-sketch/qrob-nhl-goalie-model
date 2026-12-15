@@ -9817,3 +9817,8 @@ date,market,player,team,opp,book,line,mult,price,side,model_proj,model_p,p_cal,e
 2026-12-13,winner,NYR,NYR,CBJ,model,,,,NYR,,0.56,,,,CBJ 1-2 NYR,HIT,
 2026-12-13,winner,TOR,TOR,ANA,model,,,,TOR,,0.52,,,,ANA 4-3 TOR,MISS,
 2026-12-13,winner,TBL,TBL,STL,model,,,,TBL,,0.52,,,,TBL 7-2 STL,HIT,
+2026-12-14,winner,OTT,OTT,BUF,model,,,,OTT,,0.61,,,,BUF 4-3 OTT OT/SO,MISS,
+2026-12-14,winner,PHI,PHI,FLA,model,,,,PHI,,0.54,,,,FLA 3-4 PHI OT/SO,HIT,
+2026-12-14,winner,MTL,MTL,EDM,model,,,,MTL,,0.53,,,,EDM 1-4 MTL,HIT,
+2026-12-14,winner,COL,COL,UTA,model,,,,COL,,0.62,,,,UTA 3-2 COL OT/SO,MISS,
+2026-12-14,winner,SJS,SJS,VAN,model,,,,SJS,,0.64,,,,VAN 2-5 SJS,HIT,
