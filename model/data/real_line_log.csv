@@ -9833,3 +9833,7 @@ date,market,player,team,opp,book,line,mult,price,side,model_proj,model_p,p_cal,e
 2026-12-15,winner,MIN,MIN,TOR,model,,,,MIN,,0.66,,,65%+,TOR 2-3 MIN OT/SO,HIT,
 2026-12-15,winner,UTA,UTA,NYI,model,,,,UTA,,0.63,,,,NYI 3-2 UTA OT/SO,MISS,
 2026-12-15,winner,DAL,DAL,WSH,model,,,,DAL,,0.57,,,,WSH 3-1 DAL,MISS,
+2026-12-16,winner,PHI,PHI,NYR,model,,,,PHI,,0.58,,,,NYR 2-4 PHI,HIT,
+2026-12-16,winner,COL,COL,NYI,model,,,,COL,,0.69,,,65%+,NYI 3-5 COL,HIT,
+2026-12-16,winner,ANA,ANA,VAN,model,,,,ANA,,0.69,,,65%+,VAN 2-4 ANA,HIT,
+2026-12-16,winner,VGK,VGK,SJS,model,,,,VGK,,0.68,,,65%+,SJS 4-3 VGK OT/SO,MISS,
