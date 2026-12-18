@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T19:08:33+00:00",
+ "at": "2026-12-18T19:15:11+00:00",
  "files": {
   "team_games_ANA": "fresh",
   "team_games_BOS": "fresh",
@@ -17,6 +17,14 @@
   "team_games_MIN": "fresh",
   "team_games_MTL": "fresh",
   "team_games_NSH": "fresh",
+  "team_games_NJD": "fresh",
+  "team_games_NYI": "fresh",
+  "team_games_NYR": "fresh",
+  "team_games_OTT": "fresh",
+  "team_games_PHI": "fresh",
+  "team_games_PIT": "fresh",
+  "team_games_SJS": "fresh",
+  "team_games_SEA": "fresh",
   "team_games_STL": "fresh",
   "team_games_TBL": "fresh",
   "team_games_TOR": "fresh",
@@ -24,15 +32,7 @@
   "team_games_VAN": "fresh",
   "team_games_VGK": "fresh",
   "team_games_WSH": "fresh",
-  "team_games_WPG": "fresh",
-  "team_games_NJD": "ok (1181 KB, 35 games)",
-  "team_games_NYI": "ok (3804 KB, 34 games)",
-  "team_games_NYR": "ok (3816 KB, 35 games)",
-  "team_games_OTT": "ok (3828 KB, 36 games)",
-  "team_games_SJS": "ok (1190 KB, 38 games)",
-  "team_games_SEA": "ok (1174 KB, 33 games)",
-  "team_games_PHI": "ok (3823 KB, 36 games)",
-  "team_games_PIT": "ok (3813 KB, 35 games)"
+  "team_games_WPG": "fresh"
  },
  "teams_at": {
   "BUF": "2026-12-18T13:23:41+00:00",
