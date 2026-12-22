@@ -9871,3 +9871,8 @@ date,market,player,team,opp,book,line,mult,price,side,model_proj,model_p,p_cal,e
 2026-12-20,winner,NYI,NYI,NYR,model,,,,NYI,,0.56,,,,NYR 3-4 NYI OT/SO,HIT,
 2026-12-20,winner,EDM,EDM,ANA,model,,,,EDM,,0.59,,,,ANA 2-3 EDM,HIT,
 2026-12-20,winner,COL,COL,SEA,model,,,,COL,,0.73,,,65%+,SEA 4-5 COL OT/SO,HIT,
+2026-12-21,winner,WSH,WSH,TOR,model,,,,WSH,,0.54,,,,WSH 3-0 TOR,HIT,
+2026-12-21,winner,FLA,FLA,STL,model,,,,FLA,,0.62,,,,STL 7-5 FLA,MISS,
+2026-12-21,winner,PHI,PHI,CBJ,model,,,,PHI,,0.6,,,,CBJ 4-3 PHI OT/SO,MISS,
+2026-12-21,winner,UTA,UTA,VAN,model,,,,UTA,,0.61,,,,UTA 1-5 VAN,MISS,
+2026-12-21,winner,CAR,CAR,VGK,model,,,,CAR,,0.57,,,,CAR 1-4 VGK,MISS,
