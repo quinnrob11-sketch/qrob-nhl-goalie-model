@@ -1,41 +1,41 @@
 {
- "updated": "2026-12-28 20:05 UTC",
+ "updated": "2026-12-28 20:20 UTC",
  "markets": {
   "saves": {
    "cal": {
     "a": 0.0,
     "n": 600,
-    "n_over": 250,
-    "n_under": 350,
-    "b_fit": 0.0875,
-    "b": 0.5438,
-    "b_shrink": 0.5,
-    "b_under_fit": 0.2643,
-    "b_under": 0.5,
-    "b_under_shrink": 0.7,
+    "n_over": 198,
+    "n_under": 402,
+    "b_fit": 0.3243,
+    "b": 0.7324,
+    "b_shrink": 0.396,
+    "b_under_fit": 0.5589,
+    "b_under": 0.6453,
+    "b_under_shrink": 0.804,
     "shrink": 1.0,
     "mode": "full",
     "blend": {
-     "w": 0.0,
-     "w_fit": 0.0,
-     "shrink": 0.327,
+     "w": 0.037,
+     "w_fit": 0.05,
+     "shrink": 0.734,
      "disagree": {
-      "n": 198,
-      "hit": 104,
-      "pct": 0.5253
+      "n": 185,
+      "hit": 103,
+      "pct": 0.5568
      },
      "n": 479,
      "basis": "walk-forward (479 lines)"
     },
-    "w": 0.0,
+    "w": 0.037,
     "line_a_fit": {
-     "3.5+": -0.0519
+     "3.5+": -0.0168
     },
     "line_a_used": false
    },
    "platt_ref": {
-    "a": -0.0976,
-    "b": 0.1008,
+    "a": -0.0486,
+    "b": 0.4168,
     "n": 600
    },
    "tier_cap": "LOW",
@@ -118,148 +118,132 @@
    },
    "new": {
     "plays": {
-     "n": 46,
-     "hit": 28,
-     "miss": 18,
-     "pct": 0.6087,
-     "units": 6.33,
-     "roi": 0.1375
+     "n": 36,
+     "hit": 26,
+     "miss": 10,
+     "pct": 0.7222,
+     "units": 12.45,
+     "roi": 0.3457
     },
     "overs": {
-     "n": 16,
-     "hit": 9,
-     "miss": 7,
-     "pct": 0.5625,
-     "units": 0.88,
-     "roi": 0.0549
+     "n": 7,
+     "hit": 4,
+     "miss": 3,
+     "pct": 0.5714,
+     "units": 0.57,
+     "roi": 0.0815
     },
     "unders": {
-     "n": 30,
-     "hit": 19,
-     "miss": 11,
-     "pct": 0.6333,
-     "units": 5.45,
-     "roi": 0.1816
+     "n": 29,
+     "hit": 22,
+     "miss": 7,
+     "pct": 0.7586,
+     "units": 11.88,
+     "roi": 0.4095
     },
     "tiers": {
      "HIGH": {
-      "n": 30,
-      "hit": 18,
-      "miss": 12,
-      "pct": 0.6,
-      "units": 3.64,
-      "roi": 0.1213
+      "n": 18,
+      "hit": 13,
+      "miss": 5,
+      "pct": 0.7222,
+      "units": 6.29,
+      "roi": 0.3495
      },
      "MED": {
-      "n": 10,
-      "hit": 5,
-      "miss": 5,
-      "pct": 0.5,
-      "units": -0.72,
-      "roi": -0.0718
+      "n": 14,
+      "hit": 10,
+      "miss": 4,
+      "pct": 0.7143,
+      "units": 4.65,
+      "roi": 0.3319
      },
      "LOW": {
-      "n": 6,
-      "hit": 5,
+      "n": 4,
+      "hit": 3,
       "miss": 1,
-      "pct": 0.8333,
-      "units": 3.41,
-      "roi": 0.5679
+      "pct": 0.75,
+      "units": 1.51,
+      "roi": 0.3773
      }
     },
     "before_alarm": {
      "plays": {
-      "n": 46,
-      "hit": 28,
-      "miss": 18,
-      "pct": 0.6087,
-      "units": 6.33,
-      "roi": 0.1375
+      "n": 36,
+      "hit": 26,
+      "miss": 10,
+      "pct": 0.7222,
+      "units": 12.45,
+      "roi": 0.3457
      },
      "overs": {
-      "n": 16,
-      "hit": 9,
-      "miss": 7,
-      "pct": 0.5625,
-      "units": 0.88,
-      "roi": 0.0549
+      "n": 7,
+      "hit": 4,
+      "miss": 3,
+      "pct": 0.5714,
+      "units": 0.57,
+      "roi": 0.0815
      },
      "unders": {
-      "n": 30,
-      "hit": 19,
-      "miss": 11,
-      "pct": 0.6333,
-      "units": 5.45,
-      "roi": 0.1816
+      "n": 29,
+      "hit": 22,
+      "miss": 7,
+      "pct": 0.7586,
+      "units": 11.88,
+      "roi": 0.4095
      }
     },
     "nights": [
      {
       "date": "2026-10-01",
-      "pre_over": 1,
+      "pre_over": 0,
       "pre_under": 2,
-      "over": 1,
+      "over": 0,
       "under": 2,
-      "alarm": false
-     },
-     {
-      "date": "2026-10-02",
-      "pre_over": 1,
-      "pre_under": 3,
-      "over": 1,
-      "under": 3,
-      "alarm": false
-     },
-     {
-      "date": "2026-10-03",
-      "pre_over": 3,
-      "pre_under": 4,
-      "over": 3,
-      "under": 4,
-      "alarm": false
-     },
-     {
-      "date": "2026-10-04",
-      "pre_over": 2,
-      "pre_under": 3,
-      "over": 2,
-      "under": 3,
-      "alarm": false
-     },
-     {
-      "date": "2026-10-05",
-      "pre_over": 3,
-      "pre_under": 0,
-      "over": 3,
-      "under": 0,
       "alarm": true
      },
      {
-      "date": "2026-10-06",
-      "pre_over": 1,
+      "date": "2026-10-02",
+      "pre_over": 0,
       "pre_under": 5,
-      "over": 1,
+      "over": 0,
       "under": 5,
       "alarm": true
      },
      {
-      "date": "2026-10-07",
-      "pre_over": 1,
+      "date": "2026-10-03",
+      "pre_over": 2,
+      "pre_under": 7,
+      "over": 2,
+      "under": 7,
+      "alarm": true
+     },
+     {
+      "date": "2026-10-04",
+      "pre_over": 0,
       "pre_under": 2,
-      "over": 1,
+      "over": 0,
+      "under": 2,
+      "alarm": true
+     },
+     {
+      "date": "2026-10-05",
+      "pre_over": 0,
+      "pre_under": 0,
+      "over": 0,
+      "under": 0,
+      "alarm": false
+     },
+     {
+      "date": "2026-10-06",
+      "pre_over": 3,
+      "pre_under": 2,
+      "over": 3,
       "under": 2,
       "alarm": false
      },
      {
-      "date": "2026-10-08",
-      "pre_over": 2,
-      "pre_under": 4,
-      "over": 2,
-      "under": 4,
-      "alarm": false
-     },
-     {
-      "date": "2026-10-09",
+      "date": "2026-10-07",
       "pre_over": 0,
       "pre_under": 1,
       "over": 0,
@@ -267,19 +251,35 @@
       "alarm": false
      },
      {
+      "date": "2026-10-08",
+      "pre_over": 0,
+      "pre_under": 4,
+      "over": 0,
+      "under": 4,
+      "alarm": true
+     },
+     {
+      "date": "2026-10-09",
+      "pre_over": 1,
+      "pre_under": 2,
+      "over": 1,
+      "under": 2,
+      "alarm": false
+     },
+     {
       "date": "2026-10-10",
-      "pre_over": 2,
-      "pre_under": 6,
-      "over": 2,
-      "under": 6,
+      "pre_over": 1,
+      "pre_under": 3,
+      "over": 1,
+      "under": 3,
       "alarm": false
      },
      {
       "date": "2026-10-11",
       "pre_over": 0,
-      "pre_under": 0,
+      "pre_under": 1,
       "over": 0,
-      "under": 0,
+      "under": 1,
       "alarm": false
      },
      {
@@ -657,59 +657,53 @@
    "buckets_raw": [
     {
      "bucket": "(0.5, 0.55]",
-     "pred": 0.524,
-     "actual": 0.52,
-     "n": 275
+     "pred": 0.523,
+     "actual": 0.539,
+     "n": 284
     },
     {
      "bucket": "(0.55, 0.6]",
-     "pred": 0.57,
-     "actual": 0.489,
-     "n": 180
+     "pred": 0.573,
+     "actual": 0.538,
+     "n": 197
     },
     {
      "bucket": "(0.6, 0.65]",
-     "pred": 0.62,
-     "actual": 0.526,
-     "n": 97
+     "pred": 0.619,
+     "actual": 0.525,
+     "n": 80
     },
     {
      "bucket": "(0.65, 0.7]",
-     "pred": 0.664,
-     "actual": 0.514,
-     "n": 35
+     "pred": 0.666,
+     "actual": 0.588,
+     "n": 34
     },
     {
      "bucket": "(0.7, 1.0]",
-     "pred": 0.723,
-     "actual": 0.462,
-     "n": 13
+     "pred": 0.717,
+     "actual": 0.6,
+     "n": 5
     }
    ],
    "buckets_cal": [
     {
      "bucket": "(0.5, 0.55]",
      "pred": 0.52,
-     "actual": 0.511,
-     "n": 315
+     "actual": 0.532,
+     "n": 327
     },
     {
      "bucket": "(0.55, 0.6]",
-     "pred": 0.568,
-     "actual": 0.595,
-     "n": 37
+     "pred": 0.573,
+     "actual": 0.692,
+     "n": 39
     },
     {
      "bucket": "(0.6, 0.65]",
-     "pred": 0.616,
-     "actual": 0.533,
-     "n": 15
-    },
-    {
-     "bucket": "(0.65, 0.7]",
-     "pred": 0.655,
-     "actual": 0.667,
-     "n": 3
+     "pred": 0.623,
+     "actual": 0.6,
+     "n": 10
     }
    ],
    "buckets_side": {
@@ -717,65 +711,59 @@
      "OVER": [
       {
        "bucket": "(0.5, 0.55]",
-       "pred": 0.524,
-       "actual": 0.489,
+       "pred": 0.521,
+       "actual": 0.519,
        "n": 133
       },
       {
        "bucket": "(0.55, 0.6]",
-       "pred": 0.569,
-       "actual": 0.481,
-       "n": 79
+       "pred": 0.572,
+       "actual": 0.58,
+       "n": 50
       },
       {
        "bucket": "(0.6, 0.65]",
-       "pred": 0.616,
-       "actual": 0.481,
-       "n": 27
+       "pred": 0.614,
+       "actual": 0.364,
+       "n": 11
       },
       {
        "bucket": "(0.65, 0.7]",
        "pred": 0.663,
-       "actual": 0.222,
-       "n": 9
-      },
-      {
-       "bucket": "(0.7, 1.0]",
-       "pred": 0.739,
-       "actual": 1.0,
-       "n": 2
+       "actual": 0.25,
+       "n": 4
       }
      ],
      "UNDER": [
       {
        "bucket": "(0.5, 0.55]",
        "pred": 0.525,
-       "actual": 0.549,
-       "n": 142
+       "actual": 0.556,
+       "n": 151
       },
       {
        "bucket": "(0.55, 0.6]",
-       "pred": 0.571,
-       "actual": 0.495,
-       "n": 101
+       "pred": 0.573,
+       "actual": 0.524,
+       "n": 147
       },
       {
        "bucket": "(0.6, 0.65]",
-       "pred": 0.621,
-       "actual": 0.543,
-       "n": 70
+       "pred": 0.62,
+       "actual": 0.551,
+       "n": 69
       },
       {
        "bucket": "(0.65, 0.7]",
-       "pred": 0.665,
-       "actual": 0.615,
-       "n": 26
+       "pred": 0.666,
+       "actual": 0.633,
+       "n": 30
       },
       {
        "bucket": "(0.7, 1.0]",
-       "pred": 0.721,
-       "actual": 0.364,
-       "n": 11
+       "pred": 0.717,
+       "actual": 0.6,
+       "n": 5
       }
      ]
     },
@@ -783,65 +771,59 @@
      "OVER": [
       {
        "bucket": "(0.5, 0.55]",
-       "pred": 0.523,
-       "actual": 0.476,
-       "n": 145
+       "pred": 0.521,
+       "actual": 0.529,
+       "n": 138
       },
       {
        "bucket": "(0.55, 0.6]",
-       "pred": 0.566,
-       "actual": 0.506,
-       "n": 77
+       "pred": 0.572,
+       "actual": 0.521,
+       "n": 48
       },
       {
        "bucket": "(0.6, 0.65]",
-       "pred": 0.617,
-       "actual": 0.429,
-       "n": 21
+       "pred": 0.616,
+       "actual": 0.5,
+       "n": 8
       },
       {
        "bucket": "(0.65, 0.7]",
-       "pred": 0.67,
-       "actual": 0.333,
-       "n": 6
-      },
-      {
-       "bucket": "(0.7, 1.0]",
-       "pred": 0.762,
-       "actual": 1.0,
-       "n": 1
+       "pred": 0.659,
+       "actual": 0.25,
+       "n": 4
       }
      ],
      "UNDER": [
       {
        "bucket": "(0.5, 0.55]",
        "pred": 0.525,
-       "actual": 0.541,
-       "n": 181
+       "actual": 0.544,
+       "n": 171
       },
       {
        "bucket": "(0.55, 0.6]",
-       "pred": 0.573,
-       "actual": 0.478,
-       "n": 90
+       "pred": 0.571,
+       "actual": 0.549,
+       "n": 142
       },
       {
        "bucket": "(0.6, 0.65]",
-       "pred": 0.619,
-       "actual": 0.577,
-       "n": 52
+       "pred": 0.62,
+       "actual": 0.576,
+       "n": 59
       },
       {
        "bucket": "(0.65, 0.7]",
-       "pred": 0.667,
-       "actual": 0.688,
-       "n": 16
+       "pred": 0.668,
+       "actual": 0.522,
+       "n": 23
       },
       {
        "bucket": "(0.7, 1.0]",
-       "pred": 0.721,
-       "actual": 0.364,
-       "n": 11
+       "pred": 0.715,
+       "actual": 0.571,
+       "n": 7
       }
      ]
     },
@@ -849,53 +831,41 @@
      "OVER": [
       {
        "bucket": "(0.5, 0.55]",
-       "pred": 0.519,
-       "actual": 0.477,
-       "n": 243
+       "pred": 0.517,
+       "actual": 0.489,
+       "n": 229
       },
       {
        "bucket": "(0.55, 0.6]",
        "pred": 0.568,
-       "actual": 0.357,
-       "n": 14
+       "actual": 0.455,
+       "n": 11
       },
       {
        "bucket": "(0.6, 0.65]",
-       "pred": 0.612,
-       "actual": 0.333,
-       "n": 3
-      },
-      {
-       "bucket": "(0.65, 0.7]",
-       "pred": 0.663,
-       "actual": 1.0,
+       "pred": 0.606,
+       "actual": 0.0,
        "n": 1
       }
      ],
      "UNDER": [
       {
        "bucket": "(0.5, 0.55]",
-       "pred": 0.517,
-       "actual": 0.51,
-       "n": 298
+       "pred": 0.518,
+       "actual": 0.513,
+       "n": 318
       },
       {
        "bucket": "(0.55, 0.6]",
-       "pred": 0.569,
-       "actual": 0.739,
-       "n": 23
+       "pred": 0.575,
+       "actual": 0.786,
+       "n": 28
       },
       {
        "bucket": "(0.6, 0.65]",
-       "pred": 0.617,
-       "actual": 0.583,
-       "n": 12
-      },
-      {
-       "bucket": "(0.65, 0.7]",
-       "pred": 0.652,
-       "actual": 0.5,
-       "n": 2
+       "pred": 0.624,
+       "actual": 0.667,
+       "n": 9
       }
      ]
     }
@@ -906,13 +876,13 @@
    "scores": {
     "raw model": {
      "n": 479,
-     "brier": 0.25715,
-     "logloss": 0.70801
+     "brier": 0.25467,
+     "logloss": 0.7029
     },
     "calibrated model": {
      "n": 479,
-     "brier": 0.25509,
-     "logloss": 0.70369
+     "brier": 0.25429,
+     "logloss": 0.70217
     },
     "DK no-vig": {
      "n": 479,
@@ -921,18 +891,18 @@
     },
     "blend 0.6 (old)": {
      "n": 479,
-     "brier": 0.25228,
-     "logloss": 0.69776
+     "brier": 0.25174,
+     "logloss": 0.6967
     },
     "blend fitted (new)": {
      "n": 479,
-     "brier": 0.25052,
-     "logloss": 0.69419
+     "brier": 0.2505,
+     "logloss": 0.69416
     },
     "blend fitted + line intercepts": {
      "n": 479,
-     "brier": 0.25057,
-     "logloss": 0.69429
+     "brier": 0.25053,
+     "logloss": 0.69421
     }
    },
    "reliability": {
@@ -940,43 +910,43 @@
      {
       "side": "More",
       "line": "3.5+",
-      "n": 192,
-      "pred": 0.5499,
-      "actual": 0.4844
+      "n": 157,
+      "pred": 0.5388,
+      "actual": 0.5159
      },
      {
       "side": "Less",
       "line": "3.5+",
-      "n": 287,
-      "pred": 0.5685,
-      "actual": 0.4948
+      "n": 322,
+      "pred": 0.568,
+      "actual": 0.5124
      }
     ],
     "final": [
      {
       "side": "More",
       "line": "3.5+",
-      "n": 209,
-      "pred": 0.5164,
-      "actual": 0.4785
+      "n": 204,
+      "pred": 0.5163,
+      "actual": 0.4804
      },
      {
       "side": "Less",
       "line": "3.5+",
-      "n": 270,
+      "n": 275,
       "pred": 0.517,
-      "actual": 0.4889
+      "actual": 0.4909
      }
     ]
    },
    "live": {
     "kind": "platt_blend",
-    "w_model": 0.0
+    "w_model": 0.037
    },
    "disagree_wf": {
-    "n": 198,
-    "hit": 104,
-    "pct": 0.5253
+    "n": 185,
+    "hit": 103,
+    "pct": 0.5568
    },
    "rule": {
     "all": {
