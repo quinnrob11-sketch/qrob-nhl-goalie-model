@@ -1,41 +1,41 @@
 {
- "updated": "2026-12-28 07:26 UTC",
+ "updated": "2026-12-28 07:34 UTC",
  "markets": {
   "saves": {
    "cal": {
     "a": 0.0,
     "n": 600,
-    "n_over": 197,
-    "n_under": 403,
-    "b_fit": 0.33,
-    "b": 0.736,
-    "b_shrink": 0.394,
-    "b_under_fit": 0.5617,
-    "b_under": 0.6467,
-    "b_under_shrink": 0.806,
+    "n_over": 198,
+    "n_under": 402,
+    "b_fit": 0.3243,
+    "b": 0.7324,
+    "b_shrink": 0.396,
+    "b_under_fit": 0.5589,
+    "b_under": 0.6453,
+    "b_under_shrink": 0.804,
     "shrink": 1.0,
     "mode": "full",
     "blend": {
-     "w": 0.035,
+     "w": 0.037,
      "w_fit": 0.05,
-     "shrink": 0.696,
+     "shrink": 0.734,
      "disagree": {
-      "n": 186,
+      "n": 185,
       "hit": 103,
-      "pct": 0.5538
+      "pct": 0.5568
      },
      "n": 479,
      "basis": "walk-forward (479 lines)"
     },
-    "w": 0.035,
+    "w": 0.037,
     "line_a_fit": {
-     "3.5+": -0.0167
+     "3.5+": -0.0168
     },
     "line_a_used": false
    },
    "platt_ref": {
-    "a": -0.048,
-    "b": 0.421,
+    "a": -0.0486,
+    "b": 0.4168,
     "n": 600
    },
    "tier_cap": "LOW",
@@ -658,26 +658,26 @@
     {
      "bucket": "(0.5, 0.55]",
      "pred": 0.523,
-     "actual": 0.53,
-     "n": 285
+     "actual": 0.539,
+     "n": 284
     },
     {
      "bucket": "(0.55, 0.6]",
      "pred": 0.573,
-     "actual": 0.54,
-     "n": 198
+     "actual": 0.538,
+     "n": 197
     },
     {
      "bucket": "(0.6, 0.65]",
-     "pred": 0.62,
-     "actual": 0.55,
+     "pred": 0.619,
+     "actual": 0.525,
      "n": 80
     },
     {
      "bucket": "(0.65, 0.7]",
      "pred": 0.666,
-     "actual": 0.562,
-     "n": 32
+     "actual": 0.588,
+     "n": 34
     },
     {
      "bucket": "(0.7, 1.0]",
@@ -689,9 +689,9 @@
    "buckets_cal": [
     {
      "bucket": "(0.5, 0.55]",
-     "pred": 0.519,
-     "actual": 0.531,
-     "n": 326
+     "pred": 0.52,
+     "actual": 0.532,
+     "n": 327
     },
     {
      "bucket": "(0.55, 0.6]",
@@ -712,52 +712,52 @@
       {
        "bucket": "(0.5, 0.55]",
        "pred": 0.521,
-       "actual": 0.515,
-       "n": 132
+       "actual": 0.519,
+       "n": 133
       },
       {
        "bucket": "(0.55, 0.6]",
-       "pred": 0.573,
-       "actual": 0.569,
-       "n": 51
+       "pred": 0.572,
+       "actual": 0.58,
+       "n": 50
       },
       {
        "bucket": "(0.6, 0.65]",
-       "pred": 0.618,
-       "actual": 0.455,
+       "pred": 0.614,
+       "actual": 0.364,
        "n": 11
       },
       {
        "bucket": "(0.65, 0.7]",
-       "pred": 0.666,
-       "actual": 0.0,
-       "n": 3
+       "pred": 0.663,
+       "actual": 0.25,
+       "n": 4
       }
      ],
      "UNDER": [
       {
        "bucket": "(0.5, 0.55]",
        "pred": 0.525,
-       "actual": 0.542,
-       "n": 153
+       "actual": 0.556,
+       "n": 151
       },
       {
        "bucket": "(0.55, 0.6]",
        "pred": 0.573,
-       "actual": 0.531,
+       "actual": 0.524,
        "n": 147
       },
       {
        "bucket": "(0.6, 0.65]",
        "pred": 0.62,
-       "actual": 0.565,
+       "actual": 0.551,
        "n": 69
       },
       {
        "bucket": "(0.65, 0.7]",
        "pred": 0.666,
-       "actual": 0.621,
-       "n": 29
+       "actual": 0.633,
+       "n": 30
       },
       {
        "bucket": "(0.7, 1.0]",
@@ -778,34 +778,34 @@
       {
        "bucket": "(0.55, 0.6]",
        "pred": 0.572,
-       "actual": 0.511,
-       "n": 47
+       "actual": 0.521,
+       "n": 48
       },
       {
        "bucket": "(0.6, 0.65]",
-       "pred": 0.62,
-       "actual": 0.556,
-       "n": 9
+       "pred": 0.616,
+       "actual": 0.5,
+       "n": 8
       },
       {
        "bucket": "(0.65, 0.7]",
-       "pred": 0.661,
-       "actual": 0.0,
-       "n": 3
+       "pred": 0.659,
+       "actual": 0.25,
+       "n": 4
       }
      ],
      "UNDER": [
       {
        "bucket": "(0.5, 0.55]",
        "pred": 0.525,
-       "actual": 0.543,
-       "n": 173
+       "actual": 0.544,
+       "n": 171
       },
       {
        "bucket": "(0.55, 0.6]",
        "pred": 0.571,
-       "actual": 0.546,
-       "n": 141
+       "actual": 0.549,
+       "n": 142
       },
       {
        "bucket": "(0.6, 0.65]",
@@ -815,15 +815,15 @@
       },
       {
        "bucket": "(0.65, 0.7]",
-       "pred": 0.669,
-       "actual": 0.542,
-       "n": 24
+       "pred": 0.668,
+       "actual": 0.522,
+       "n": 23
       },
       {
        "bucket": "(0.7, 1.0]",
-       "pred": 0.717,
-       "actual": 0.5,
-       "n": 6
+       "pred": 0.715,
+       "actual": 0.571,
+       "n": 7
       }
      ]
     },
@@ -876,13 +876,13 @@
    "scores": {
     "raw model": {
      "n": 479,
-     "brier": 0.2546,
-     "logloss": 0.70277
+     "brier": 0.25467,
+     "logloss": 0.7029
     },
     "calibrated model": {
      "n": 479,
-     "brier": 0.25424,
-     "logloss": 0.70207
+     "brier": 0.25429,
+     "logloss": 0.70217
     },
     "DK no-vig": {
      "n": 479,
@@ -891,13 +891,13 @@
     },
     "blend 0.6 (old)": {
      "n": 479,
-     "brier": 0.25171,
-     "logloss": 0.69665
+     "brier": 0.25174,
+     "logloss": 0.6967
     },
     "blend fitted (new)": {
      "n": 479,
      "brier": 0.2505,
-     "logloss": 0.69415
+     "logloss": 0.69416
     },
     "blend fitted + line intercepts": {
      "n": 479,
@@ -910,16 +910,16 @@
      {
       "side": "More",
       "line": "3.5+",
-      "n": 156,
+      "n": 157,
       "pred": 0.5388,
-      "actual": 0.5128
+      "actual": 0.5159
      },
      {
       "side": "Less",
       "line": "3.5+",
-      "n": 323,
-      "pred": 0.5677,
-      "actual": 0.5108
+      "n": 322,
+      "pred": 0.568,
+      "actual": 0.5124
      }
     ],
     "final": [
@@ -941,12 +941,12 @@
    },
    "live": {
     "kind": "platt_blend",
-    "w_model": 0.035
+    "w_model": 0.037
    },
    "disagree_wf": {
-    "n": 186,
+    "n": 185,
     "hit": 103,
-    "pct": 0.5538
+    "pct": 0.5568
    },
    "rule": {
     "all": {
