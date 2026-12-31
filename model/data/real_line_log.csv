@@ -9923,3 +9923,8 @@ date,market,player,team,opp,book,line,mult,price,side,model_proj,model_p,p_cal,e
 2026-12-29,winner,UTA,UTA,NJD,model,,,,UTA,,0.52,,,,NJD 2-5 UTA,HIT,
 2026-12-29,winner,PHI,PHI,SEA,model,,,,PHI,,0.52,,,,PHI 1-3 SEA,MISS,
 2026-12-29,winner,ANA,ANA,TOR,model,,,,ANA,,0.63,,,,TOR 5-2 ANA,MISS,
+2026-12-30,winner,WSH,WSH,NYI,model,,,,WSH,,0.53,,,,WSH 4-2 NYI,HIT,
+2026-12-30,winner,FLA,FLA,BUF,model,,,,FLA,,0.6,,,,BUF 3-4 FLA OT/SO,HIT,
+2026-12-30,winner,BOS,BOS,EDM,model,,,,BOS,,0.52,,,,EDM 4-1 BOS,MISS,
+2026-12-30,winner,VAN,VAN,SEA,model,,,,VAN,,0.52,,,,SEA 1-3 VAN,HIT,
+2026-12-30,winner,LAK,LAK,TOR,model,,,,LAK,,0.65,,,65%+,TOR 2-3 LAK,HIT,
