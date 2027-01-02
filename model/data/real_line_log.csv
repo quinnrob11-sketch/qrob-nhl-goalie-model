@@ -9936,3 +9936,8 @@ date,market,player,team,opp,book,line,mult,price,side,model_proj,model_p,p_cal,e
 2026-12-31,winner,UTA,UTA,COL,model,,,,UTA,,0.5,,,,COL 1-2 UTA,HIT,
 2026-12-31,winner,WPG,WPG,CGY,model,,,,WPG,,0.5,,,,WPG 2-5 CGY,MISS,
 2026-12-31,winner,DAL,DAL,NYR,model,,,,DAL,,0.65,,,65%+,NYR 5-4 DAL,MISS,
+2027-01-01,winner,NSH,NSH,FLA,model,,,,NSH,,0.54,,,,FLA 3-4 NSH OT/SO,HIT,
+2027-01-01,winner,CHI,CHI,BOS,model,,,,CHI,,0.51,,,,BOS 2-3 CHI,HIT,
+2027-01-01,winner,NJD,NJD,ANA,model,,,,NJD,,0.51,,,,NJD 1-3 ANA,MISS,
+2027-01-01,winner,SJS,SJS,PHI,model,,,,SJS,,0.51,,,,PHI 2-1 SJS,MISS,
+2027-01-01,winner,MIN,MIN,PIT,model,,,,MIN,,0.52,,,,MIN 5-2 PIT,HIT,
